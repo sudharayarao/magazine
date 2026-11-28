@@ -14,6 +14,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Shows script errors at the bottom of the page (helps find problems on phones and tablets without a console)
+    window.onerror = function (msg, src, line) {
+      var el = document.getElementById('jsError');
+      if (el) { el.hidden = false; el.textContent += 'Error: ' + msg + ' (' + String(src || '').split('/').pop() + ':' + line + ')\n'; }
+    };
+  </script>
   <script type="module" src="js/app.js"></script>
 </head>
 <body>
@@ -31,7 +38,28 @@
         <h2>All issues</h2>
         <span id="count" class="count"></span>
       </div>
-      <ul id="grid" class="grid" aria-live="polite"></ul>
+      <ul id="grid" class="grid" aria-live="polite">
+        <!-- shelf:start -->
+        <li class="card"><a class="cover" href="data/magazine-plan-04%20-%20Magazine.pdf"><img src="covers/magazine-plan-04%20-%20Magazine.jpg" alt=""></a>
+          <div class="meta"><h3>Magazine Plan 04 Magazine</h3><p class="sub">13 pages · 2.6 MB</p>
+          <div class="actions"><a class="btn primary" href="data/magazine-plan-04%20-%20Magazine.pdf"><span class="lbl">Read</span></a></div></div></li>
+        <li class="card"><a class="cover" href="data/magazine-plan-02%20-%20Magazine.pdf"><img src="covers/magazine-plan-02%20-%20Magazine.jpg" alt=""></a>
+          <div class="meta"><h3>Magazine Plan 02 Magazine</h3><p class="sub">14 pages · 2.9 MB</p>
+          <div class="actions"><a class="btn primary" href="data/magazine-plan-02%20-%20Magazine.pdf"><span class="lbl">Read</span></a></div></div></li>
+        <li class="card"><a class="cover" href="data/magazine-plan-01%20-%20Magazine.pdf"><img src="covers/magazine-plan-01%20-%20Magazine.jpg" alt=""></a>
+          <div class="meta"><h3>Magazine Plan 01 Magazine</h3><p class="sub">14 pages · 2.8 MB</p>
+          <div class="actions"><a class="btn primary" href="data/magazine-plan-01%20-%20Magazine.pdf"><span class="lbl">Read</span></a></div></div></li>
+        <li class="card"><a class="cover" href="data/magazine-plan-05%20-%20Magazine.pdf"><img src="covers/magazine-plan-05%20-%20Magazine.jpg" alt=""></a>
+          <div class="meta"><h3>Magazine Plan 05 Magazine</h3><p class="sub">14 pages · 2.6 MB</p>
+          <div class="actions"><a class="btn primary" href="data/magazine-plan-05%20-%20Magazine.pdf"><span class="lbl">Read</span></a></div></div></li>
+        <li class="card"><a class="cover" href="data/magazine-plan-03%20-%20Magazine.pdf"><img src="covers/magazine-plan-03%20-%20Magazine.jpg" alt=""></a>
+          <div class="meta"><h3>Magazine Plan 03 Magazine</h3><p class="sub">13 pages · 2.3 MB</p>
+          <div class="actions"><a class="btn primary" href="data/magazine-plan-03%20-%20Magazine.pdf"><span class="lbl">Read</span></a></div></div></li>
+        <li class="card"><a class="cover" href="data/magazine-high-risk-project.pdf"><img src="covers/magazine-high-risk-project.jpg" alt=""></a>
+          <div class="meta"><h3>Magazine High Risk Project</h3><p class="sub">12 pages · 2.3 MB</p>
+          <div class="actions"><a class="btn primary" href="data/magazine-high-risk-project.pdf"><span class="lbl">Read</span></a></div></div></li>
+        <!-- shelf:end -->
+      </ul>
       <div id="empty" class="empty" hidden>
         <p class="empty-title">No issues yet</p>
         <p>New issues will appear here as soon as they're published.</p>
@@ -40,6 +68,7 @@
         <p class="empty-title">Couldn't load the issues</p>
         <p>Check your connection and <a href="" onclick="location.reload();return false">try again</a>.</p>
       </div>
+      <pre id="jsError" class="js-error" hidden></pre>
     </main>
 
     <footer class="foot wrap">

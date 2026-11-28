@@ -484,3 +484,8 @@ body.reading { overflow: hidden; }
   .cover:hover { transform: none; }
   .coach-zone.mid svg { animation: none; }
 }
+
+/* plain-HTML shelf and error box for older iPads */
+.cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+a.cover, a.btn { text-decoration: none; color: inherit; }
+.js-error { white-space: pre-wrap; font-size: 11px; color: var(--ink-2); margin-top: 12px; }

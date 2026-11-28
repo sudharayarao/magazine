@@ -1,0 +1,59 @@
+{
+  "generated": "2026-11-28T18:48:56.893Z",
+  "magazines": [
+    {
+      "file": "data/magazine-plan-04 - Magazine.pdf",
+      "name": "magazine-plan-04 - Magazine.pdf",
+      "title": "Magazine Plan 04 Magazine",
+      "pages": 13,
+      "cover": "covers/magazine-plan-04 - Magazine.jpg",
+      "size": 2734775,
+      "date": "2026-11-20T18:57:38-06:00"
+    },
+    {
+      "file": "data/magazine-plan-02 - Magazine.pdf",
+      "name": "magazine-plan-02 - Magazine.pdf",
+      "title": "Magazine Plan 02 Magazine",
+      "pages": 14,
+      "cover": "covers/magazine-plan-02 - Magazine.jpg",
+      "size": 3079866,
+      "date": "2026-11-20T18:57:38-06:00"
+    },
+    {
+      "file": "data/magazine-plan-01 - Magazine.pdf",
+      "name": "magazine-plan-01 - Magazine.pdf",
+      "title": "Magazine Plan 01 Magazine",
+      "pages": 14,
+      "cover": "covers/magazine-plan-01 - Magazine.jpg",
+      "size": 2956649,
+      "date": "2026-11-20T18:57:38-06:00"
+    },
+    {
+      "file": "data/magazine-plan-05 - Magazine.pdf",
+      "name": "magazine-plan-05 - Magazine.pdf",
+      "title": "Magazine Plan 05 Magazine",
+      "pages": 14,
+      "cover": "covers/magazine-plan-05 - Magazine.jpg",
+      "size": 2675515,
+      "date": "2026-11-20T18:52:14-06:00"
+    },
+    {
+      "file": "data/magazine-plan-03 - Magazine.pdf",
+      "name": "magazine-plan-03 - Magazine.pdf",
+      "title": "Magazine Plan 03 Magazine",
+      "pages": 13,
+      "cover": "covers/magazine-plan-03 - Magazine.jpg",
+      "size": 2378002,
+      "date": "2026-11-20T18:52:14-06:00"
+    },
+    {
+      "file": "data/magazine-high-risk-project.pdf",
+      "name": "magazine-high-risk-project.pdf",
+      "title": "Magazine High Risk Project",
+      "pages": 12,
+      "cover": "covers/magazine-high-risk-project.jpg",
+      "size": 2438802,
+      "date": "2026-11-20T18:52:14-06:00"
+    }
+  ]
+}
