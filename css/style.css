@@ -91,6 +91,9 @@ a { color: var(--accent); }
   font-size: 24px;
 }
 .count { font-size: 14px; color: var(--ink-2); }
+.shelf + .shelf { margin-top: 56px; }
+.shelf-sub { margin: 4px 0 0; font-size: 14px; color: var(--ink-2); max-width: 60ch; }
+.shelf-head .count { flex: none; }
 
 .grid {
   list-style: none;

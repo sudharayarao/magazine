@@ -211,12 +211,14 @@ function catalogFromSaved() {
  * Catalog (home page)
  * ------------------------------------------------------------------ */
 let catalog = [];
+let shelves = [];   // [{ id, title, subtitle }] from the manifest; a subfolder of data/ is a shelf
 
 async function loadCatalog() {
   try {
     const r = await fetch(CONFIG.manifest, { cache: 'no-cache' });
     if (r.ok) {
       const j = await r.json();
+      shelves = j.shelves || [];
       return (j.magazines || j);
     }
   } catch { /* fall through */ }
@@ -239,9 +241,25 @@ async function loadCatalog() {
 }
 
 function renderSkeleton() {
-  $('#grid').innerHTML = Array.from({ length: 4 }, () => `
+  $('#shelves').innerHTML = `<section class="shelf"><div class="shelf-head"><div><h2>Loading</h2></div></div><ul class="grid">${Array.from({ length: 4 }, () => `
     <li class="card skeleton"><div class="cover"></div>
-      <div class="meta"><h3>Loading issue</h3><p class="sub">Loading</p></div></li>`).join('');
+      <div class="meta"><h3>Loading issue</h3><p class="sub">Loading</p></div></li>`).join('')}</ul></section>`;
+}
+
+/* Group the catalog into shelves, in manifest order. Issues without a known shelf go on the main one. */
+function groupShelves() {
+  const fileShelf = (m) => m.shelf ?? (m.file.split('/').length > 2 ? m.file.split('/')[1] : '');
+  const list = shelves.length ? shelves.map((sh) => ({ ...sh, items: [] })) : [];
+  const byId = new Map(list.map((sh) => [sh.id, sh]));
+  for (const m of catalog) {
+    const id = fileShelf(m);
+    if (!byId.has(id)) {
+      const sh = { id, title: id ? titleFromName(id) : 'All issues', subtitle: '', items: [] };
+      byId.set(id, sh); list.push(sh);
+    }
+    byId.get(id).items.push(m);
+  }
+  return list.filter((sh) => sh.items.length);
 }
 
 function subline(m) {
@@ -249,13 +267,25 @@ function subline(m) {
 }
 
 function renderCatalog() {
-  const grid = $('#grid');
-  grid.innerHTML = '';
+  const host = $('#shelves');
+  host.innerHTML = '';
   $('#empty').hidden = catalog.length > 0;
-  $('#count').textContent = catalog.length ? `${catalog.length} issue${catalog.length > 1 ? 's' : ''}` : '';
   const now = Date.now();
+  const groups = groupShelves();
+  catalog = groups.flatMap((sh) => sh.items);   // card index = position in shelf order
+  const grids = new Map();
+  for (const sh of groups) {
+    const sec = document.createElement('section');
+    sec.className = 'shelf';
+    sec.innerHTML = `<div class="shelf-head"><div><h2>${escapeHtml(sh.title)}</h2>${sh.subtitle ? `<p class="shelf-sub">${escapeHtml(sh.subtitle)}</p>` : ''}</div>
+      <span class="count">${sh.items.length} issue${sh.items.length > 1 ? 's' : ''}</span></div><ul class="grid"></ul>`;
+    host.appendChild(sec);
+    grids.set(sh, $('.grid', sec));
+  }
+  const gridOf = new Map(groups.flatMap((sh) => sh.items.map((m) => [m, grids.get(sh)])));
 
   catalog.forEach((m, i) => {
+    const grid = gridOf.get(m);
     const li = document.createElement('li');
     li.className = 'card';
     const isNew = m.date && now - new Date(m.date) < CONFIG.newDays * 864e5;
@@ -286,7 +316,7 @@ function escapeHtml(s) {
   return String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
 
-$('#grid').addEventListener('click', (e) => {
+$('#shelves').addEventListener('click', (e) => {
   const li = e.target.closest('.card');
   if (!li || li.dataset.i == null) return;
   const m = catalog[+li.dataset.i];
@@ -1145,7 +1175,7 @@ window.addEventListener('hashchange', route);
     }
   } catch (err) {
     console.error(err);
-    $('#grid').innerHTML = '';
+    $('#shelves').innerHTML = '';
     $('#error').hidden = false;
   }
 })();

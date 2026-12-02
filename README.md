@@ -15,6 +15,19 @@ Free magazines, published at **https://suryarao.in/magazine/**.
 3. The **Publish magazine site** workflow rebuilds `magazines.json` and
    deploys the site. The new issue is live in about a minute.
 
+### A series on its own shelf
+
+Put a series in a subfolder of `data/`. Each subfolder becomes its own shelf on the
+home page, with its issues in file-name order (so name them `01 …`, `02 …`). An
+optional `shelf.json` in the folder sets the shelf's heading:
+
+```json
+{ "title": "DEEP/GEN · Advances in Deep Generative Models", "subtitle": "…" }
+```
+
+PDFs directly in `data/` go on the "Single issues" shelf. Shelves with the newest
+issue come first. Cover pictures for a shelf live in `covers/<folder>/`.
+
 GitHub won't accept a single file over 100 MB, so compress very large PDFs
 before adding them.
 
@@ -47,7 +60,7 @@ index.html                 home page + reader
 css/style.css
 js/app.js                  catalog, PDF rendering, page-turn animation and sound, gestures
 vendor/pdfjs/              PDF.js 4.10.38 (Mozilla, Apache-2.0)
-tools/build-manifest.mjs   writes magazines.json from data/*.pdf
+tools/build-manifest.mjs   writes magazines.json from data/*.pdf and data/<shelf>/*.pdf
 .github/workflows/pages.yml
-data/                      the issues (PDFs)
+data/                      the issues (PDFs); data/<shelf>/ for a series shelf
 ```
