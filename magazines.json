@@ -1,6 +1,12 @@
 {
-  "generated": "2026-12-03T23:09:38.128Z",
+  "generated": "2026-12-05T12:12:17.906Z",
   "shelves": [
+    {
+      "id": "fullstack-java",
+      "title": "FULL/STACK · Build a Java App End to End",
+      "subtitle": "A five-issue series on one small contacts app: Angular and Node.js in front, Spring Boot in the middle, MySQL at the back, Docker around it all. Each feature is taught in exactly one issue.",
+      "count": 5
+    },
     {
       "id": "citiftp",
       "title": "FUND/FLOW · CitiFTP: Funds Transfer Pricing",
@@ -22,6 +28,56 @@
   ],
   "magazines": [
     {
+      "file": "data/fullstack-java/01 Three Tiers, One Request.pdf",
+      "name": "01 Three Tiers, One Request.pdf",
+      "title": "01 Three Tiers, One Request",
+      "shelf": "fullstack-java",
+      "pages": 8,
+      "cover": "covers/fullstack-java/01 Three Tiers, One Request.jpg",
+      "size": 1555104,
+      "date": "2026-12-05T12:12:04.165Z"
+    },
+    {
+      "file": "data/fullstack-java/02 Data That Lasts.pdf",
+      "name": "02 Data That Lasts.pdf",
+      "title": "02 Data That Lasts",
+      "shelf": "fullstack-java",
+      "pages": 8,
+      "cover": "covers/fullstack-java/02 Data That Lasts.jpg",
+      "size": 1591639,
+      "date": "2026-12-05T12:12:04.181Z"
+    },
+    {
+      "file": "data/fullstack-java/03 Rules and Proof.pdf",
+      "name": "03 Rules and Proof.pdf",
+      "title": "03 Rules And Proof",
+      "shelf": "fullstack-java",
+      "pages": 8,
+      "cover": "covers/fullstack-java/03 Rules and Proof.jpg",
+      "size": 1630713,
+      "date": "2026-12-05T12:12:04.198Z"
+    },
+    {
+      "file": "data/fullstack-java/04 Screen and Server.pdf",
+      "name": "04 Screen and Server.pdf",
+      "title": "04 Screen And Server",
+      "shelf": "fullstack-java",
+      "pages": 8,
+      "cover": "covers/fullstack-java/04 Screen and Server.jpg",
+      "size": 1750418,
+      "date": "2026-12-05T12:12:04.213Z"
+    },
+    {
+      "file": "data/fullstack-java/05 Ship It in One Step.pdf",
+      "name": "05 Ship It in One Step.pdf",
+      "title": "05 Ship It In One Step",
+      "shelf": "fullstack-java",
+      "pages": 9,
+      "cover": "covers/fullstack-java/05 Ship It in One Step.jpg",
+      "size": 1636580,
+      "date": "2026-12-05T12:12:04.228Z"
+    },
+    {
       "file": "data/citiftp/01 The Price of Money.pdf",
       "name": "01 The Price of Money.pdf",
       "title": "01 The Price Of Money",
@@ -29,7 +85,7 @@
       "pages": 9,
       "cover": "covers/citiftp/01 The Price of Money.jpg",
       "size": 1576990,
-      "date": "2026-12-03T23:05:36.219Z"
+      "date": "2026-12-01T23:27:46-06:00"
     },
     {
       "file": "data/citiftp/02 Inside the Engine.pdf",
@@ -39,7 +95,7 @@
       "pages": 11,
       "cover": "covers/citiftp/02 Inside the Engine.jpg",
       "size": 1707986,
-      "date": "2026-12-03T23:09:10.377Z"
+      "date": "2026-12-03T17:09:42-06:00"
     },
     {
       "file": "data/deep-gen/01 Likelihood & Energy.pdf",
