@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-05T12:12:17.906Z",
+  "generated": "2026-12-07T15:31:08.195Z",
   "shelves": [
     {
-      "id": "fullstack-java",
-      "title": "FULL/STACK · Build a Java App End to End",
-      "subtitle": "A five-issue series on one small contacts app: Angular and Node.js in front, Spring Boot in the middle, MySQL at the back, Docker around it all. Each feature is taught in exactly one issue.",
+      "id": "karat",
+      "title": "KARAT/PREP · Get Ready for a Karat Interview",
+      "subtitle": "A five-issue series from eleven lessons: how the interview works, SQL from basics to reconciliation, Java for the coding round, Spring Boot and REST, your intro and resume stories, and the day itself. Each lesson is taught in exactly one issue.",
       "count": 5
     },
     {
@@ -12,6 +12,12 @@
       "title": "FUND/FLOW · CitiFTP: Funds Transfer Pricing",
       "subtitle": "A two-issue series on a global funds transfer pricing platform, from the Business Analyst's seat: the business in Issue 01, the engine in Issue 02.",
       "count": 2
+    },
+    {
+      "id": "fullstack-java",
+      "title": "FULL/STACK · Build a Java App End to End",
+      "subtitle": "A five-issue series on one small contacts app: Angular and Node.js in front, Spring Boot in the middle, MySQL at the back, Docker around it all. Each feature is taught in exactly one issue.",
+      "count": 5
     },
     {
       "id": "deep-gen",
@@ -28,54 +34,54 @@
   ],
   "magazines": [
     {
-      "file": "data/fullstack-java/01 Three Tiers, One Request.pdf",
-      "name": "01 Three Tiers, One Request.pdf",
-      "title": "01 Three Tiers, One Request",
-      "shelf": "fullstack-java",
+      "file": "data/karat/01 Inside the Room.pdf",
+      "name": "01 Inside the Room.pdf",
+      "title": "01 Inside The Room",
+      "shelf": "karat",
       "pages": 8,
-      "cover": "covers/fullstack-java/01 Three Tiers, One Request.jpg",
-      "size": 1555104,
-      "date": "2026-12-05T12:12:04.165Z"
+      "cover": "covers/karat/01 Inside the Room.jpg",
+      "size": 1593851,
+      "date": "2026-12-07T15:31:04.777Z"
     },
     {
-      "file": "data/fullstack-java/02 Data That Lasts.pdf",
-      "name": "02 Data That Lasts.pdf",
-      "title": "02 Data That Lasts",
-      "shelf": "fullstack-java",
-      "pages": 8,
-      "cover": "covers/fullstack-java/02 Data That Lasts.jpg",
-      "size": 1591639,
-      "date": "2026-12-05T12:12:04.181Z"
+      "file": "data/karat/02 Rows, Groups & Joins.pdf",
+      "name": "02 Rows, Groups & Joins.pdf",
+      "title": "02 Rows, Groups & Joins",
+      "shelf": "karat",
+      "pages": 10,
+      "cover": "covers/karat/02 Rows, Groups & Joins.jpg",
+      "size": 2026073,
+      "date": "2026-12-07T15:31:04.779Z"
     },
     {
-      "file": "data/fullstack-java/03 Rules and Proof.pdf",
-      "name": "03 Rules and Proof.pdf",
-      "title": "03 Rules And Proof",
-      "shelf": "fullstack-java",
-      "pages": 8,
-      "cover": "covers/fullstack-java/03 Rules and Proof.jpg",
-      "size": 1630713,
-      "date": "2026-12-05T12:12:04.198Z"
-    },
-    {
-      "file": "data/fullstack-java/04 Screen and Server.pdf",
-      "name": "04 Screen and Server.pdf",
-      "title": "04 Screen And Server",
-      "shelf": "fullstack-java",
-      "pages": 8,
-      "cover": "covers/fullstack-java/04 Screen and Server.jpg",
-      "size": 1750418,
-      "date": "2026-12-05T12:12:04.213Z"
-    },
-    {
-      "file": "data/fullstack-java/05 Ship It in One Step.pdf",
-      "name": "05 Ship It in One Step.pdf",
-      "title": "05 Ship It In One Step",
-      "shelf": "fullstack-java",
+      "file": "data/karat/03 Windows & Reconciliation.pdf",
+      "name": "03 Windows & Reconciliation.pdf",
+      "title": "03 Windows & Reconciliation",
+      "shelf": "karat",
       "pages": 9,
-      "cover": "covers/fullstack-java/05 Ship It in One Step.jpg",
-      "size": 1636580,
-      "date": "2026-12-05T12:12:04.228Z"
+      "cover": "covers/karat/03 Windows & Reconciliation.jpg",
+      "size": 1896040,
+      "date": "2026-12-07T15:31:04.781Z"
+    },
+    {
+      "file": "data/karat/04 Java at Your Fingertips.pdf",
+      "name": "04 Java at Your Fingertips.pdf",
+      "title": "04 Java At Your Fingertips",
+      "shelf": "karat",
+      "pages": 9,
+      "cover": "covers/karat/04 Java at Your Fingertips.jpg",
+      "size": 1764551,
+      "date": "2026-12-07T15:31:04.783Z"
+    },
+    {
+      "file": "data/karat/05 Your Story, Your API.pdf",
+      "name": "05 Your Story, Your API.pdf",
+      "title": "05 Your Story, Your API",
+      "shelf": "karat",
+      "pages": 10,
+      "cover": "covers/karat/05 Your Story, Your API.jpg",
+      "size": 1716956,
+      "date": "2026-12-07T15:31:04.784Z"
     },
     {
       "file": "data/citiftp/01 The Price of Money.pdf",
@@ -96,6 +102,56 @@
       "cover": "covers/citiftp/02 Inside the Engine.jpg",
       "size": 1707986,
       "date": "2026-12-03T17:09:42-06:00"
+    },
+    {
+      "file": "data/fullstack-java/01 Three Tiers, One Request.pdf",
+      "name": "01 Three Tiers, One Request.pdf",
+      "title": "01 Three Tiers, One Request",
+      "shelf": "fullstack-java",
+      "pages": 8,
+      "cover": "covers/fullstack-java/01 Three Tiers, One Request.jpg",
+      "size": 1555104,
+      "date": "2026-12-01T23:27:46-06:00"
+    },
+    {
+      "file": "data/fullstack-java/02 Data That Lasts.pdf",
+      "name": "02 Data That Lasts.pdf",
+      "title": "02 Data That Lasts",
+      "shelf": "fullstack-java",
+      "pages": 8,
+      "cover": "covers/fullstack-java/02 Data That Lasts.jpg",
+      "size": 1591639,
+      "date": "2026-12-01T23:27:46-06:00"
+    },
+    {
+      "file": "data/fullstack-java/03 Rules and Proof.pdf",
+      "name": "03 Rules and Proof.pdf",
+      "title": "03 Rules And Proof",
+      "shelf": "fullstack-java",
+      "pages": 8,
+      "cover": "covers/fullstack-java/03 Rules and Proof.jpg",
+      "size": 1630713,
+      "date": "2026-12-01T23:27:46-06:00"
+    },
+    {
+      "file": "data/fullstack-java/04 Screen and Server.pdf",
+      "name": "04 Screen and Server.pdf",
+      "title": "04 Screen And Server",
+      "shelf": "fullstack-java",
+      "pages": 8,
+      "cover": "covers/fullstack-java/04 Screen and Server.jpg",
+      "size": 1750418,
+      "date": "2026-12-03T17:09:42-06:00"
+    },
+    {
+      "file": "data/fullstack-java/05 Ship It in One Step.pdf",
+      "name": "05 Ship It in One Step.pdf",
+      "title": "05 Ship It In One Step",
+      "shelf": "fullstack-java",
+      "pages": 9,
+      "cover": "covers/fullstack-java/05 Ship It in One Step.jpg",
+      "size": 1636580,
+      "date": "2026-12-01T23:27:46-06:00"
     },
     {
       "file": "data/deep-gen/01 Likelihood & Energy.pdf",
